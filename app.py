@@ -52,8 +52,89 @@ button[data-baseweb="tab"] { font-weight: 600; }
 div[data-testid="stChatInput"] { border-radius: 16px; }
 .stButton > button { border-radius: 12px; font-weight: 600; border: 1px solid #3a4580; }
 .stButton > button[kind="primary"] { background: linear-gradient(90deg,#7c3aed,#db2777); border: 0; }
+
+:root { color-scheme: dark; }
+/* text everywhere */
+.stApp, [data-testid="stSidebar"] *, [data-testid="stWidgetLabel"] *, [data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li, [data-testid="stRadio"] *, [data-testid="stCheckbox"] *,
+[data-testid="stToggle"] *, [data-testid="stExpander"] summary *, label, .stApp h1, .stApp h2, .stApp h3, .stApp h4 { color: #e8ecf8 !important; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] * { color: #8d97c4 !important; }
+.card, .card b { color: #e8ecf8 !important; }
+header[data-testid="stHeader"] *, [data-testid="stToolbar"] * { color: #cbd5ff !important; }
+.stAppDeployButton { display: none !important; }
+/* sliders */
+[data-testid="stSliderThumbValue"], [data-testid="stTickBarMin"], [data-testid="stTickBarMax"] { color: #c4b5fd !important; }
+/* inputs / selects */
+[data-baseweb="input"], [data-baseweb="base-input"], [data-baseweb="select"] > div, input, textarea
+  { background: #1a2244 !important; color: #fff !important; border-color: #33407a !important; }
+[data-baseweb="popover"] ul, [data-baseweb="menu"] { background: #1a2244 !important; }
+[data-baseweb="popover"] li, [data-baseweb="popover"] li * { color: #e8ecf8 !important; }
+/* tabs */
+button[data-baseweb="tab"] { color: #aeb8e6 !important; }
+button[data-baseweb="tab"][aria-selected="true"], button[data-baseweb="tab"][aria-selected="true"] * { color: #fff !important; }
+/* chat */
+[data-testid="stBottom"], [data-testid="stBottom"] > div, [data-testid="stBottomBlockContainer"] { background: transparent !important; }
+[data-testid="stChatInput"], [data-testid="stChatInput"] > div { background: #1a2244 !important; border-color: #3a4580 !important; }
+[data-testid="stChatInput"] textarea { color: #fff !important; }
+[data-testid="stChatInput"] textarea::placeholder { color: #8d97c4 !important; }
+[data-testid="stChatMessage"] { background: #121a36 !important; border: 1px solid #263059; border-radius: 16px; }
+/* expander + alerts */
+[data-testid="stExpander"] { background: #121a36; border: 1px solid #263059 !important; border-radius: 14px; }
+[data-testid="stAlert"] { background: #172046 !important; border: 1px solid #2c3a74; border-radius: 14px; }
+[data-testid="stAlert"] * { color: #dbe3ff !important; }
+/* dark JSON / code panel */
+pre.jbox { background: #0d1430; color: #d6defa; border: 1px solid #263059; border-radius: 14px; padding: 14px 16px;
+           font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: .8rem; line-height: 1.5;
+           max-height: 420px; overflow: auto; white-space: pre-wrap; word-break: break-word; }
+pre.jbox .k { color: #a78bfa; } pre.jbox .s { color: #fda4af; } pre.jbox .n { color: #7dd3fc; } pre.jbox .b { color: #fbbf24; }
+
+/* code / json blocks */
+[data-testid="stCode"], [data-testid="stCode"] pre, [data-testid="stCode"] code, [data-testid="stCode"] span
+  { background: #0d1430 !important; color: #d6defa !important; }
+[data-testid="stCode"] { border: 1px solid #263059; border-radius: 14px; }
+[data-testid="stCode"] pre { white-space: pre-wrap !important; word-break: break-word !important; max-height: 420px; overflow: auto; }
+[data-testid="stCode"] button { background: #1a2244 !important; color: #fff !important; }
+/* number input +/- */
+[data-testid="stNumberInputContainer"], [data-testid="stNumberInputContainer"] * { background-color: #1a2244 !important; color: #fff !important; }
+[data-testid="stNumberInput"] [data-testid="stWidgetLabel"], [data-testid="stNumberInput"] [data-testid="stWidgetLabel"] * { background: transparent !important; }
+[data-testid="stNumberInput"] button svg { fill: #fff !important; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] * { color: #aab4e0 !important; }
 </style>
 """, unsafe_allow_html=True)
+
+
+import html as _html
+import re as _re
+
+
+def jsonbox(obj, collapse_lists: bool = True) -> None:
+    """Dark, readable JSON panel (replaces the white st.json viewer)."""
+    def short(o):
+        if collapse_lists and isinstance(o, list) and len(o) > 6:
+            return f"[{len(o)} items: " + ", ".join(json.dumps(x) for x in o[:3]) + ", …]"
+        if isinstance(o, dict):
+            return {k: short(v) for k, v in o.items()}
+        return o
+    txt = json.dumps(short(obj), indent=2, default=ob._json_default, ensure_ascii=False)
+    try:
+        st.code(txt, language="json", wrap_lines=True)
+    except TypeError:                      # older Streamlit without wrap_lines
+        st.code(txt, language="json")
+
+
+def dark_bar(series: pd.Series, color: str = "#a78bfa", height: float = 2.6, ylabel: str = "") -> None:
+    fig, ax = plt.subplots(figsize=(5, height), facecolor="none")
+    ax.set_facecolor("none")
+    ax.bar([str(i) for i in series.index], series.values, color=color, width=.65)
+    ax.tick_params(colors="#aeb8e6", labelsize=8)
+    ax.set_ylabel(ylabel, color="#aeb8e6", fontsize=8)
+    for sp in ("top", "right"): ax.spines[sp].set_visible(False)
+    for sp in ("left", "bottom"): ax.spines[sp].set_color("#33407a")
+    ax.grid(axis="y", color="#263059", lw=.6); ax.set_axisbelow(True)
+    fig.tight_layout()
+    import io
+    buf = io.BytesIO(); fig.savefig(buf, format="png", transparent=True, dpi=200, bbox_inches="tight")
+    plt.close(fig); st.image(buf)
 
 
 def kpi(col, label, value, sub=""):
@@ -143,7 +224,7 @@ st.markdown(f'<div class="hero"><h1>🛰️ Smart City Delivery Control Tower</h
 k = st.columns(5)
 kpi(k[0], "Fleet size", len(project["vehicle_capabilities"]), "vehicles")
 kpi(k[1], "Charging bays", project["charging_bays"], "shared")
-kpi(k[2], "Risk multiplier λ", project["risk_lambda"], "cost scaling")
+kpi(k[2], "Risk multiplier", project["risk_lambda"], "λ · cost scaling")
 kpi(k[3], "Weather", (risk["context"]["weather"].title() if risk else "—"),
     (risk["context"]["rush_hour"].replace("_", " ") if risk else ""))
 kpi(k[4], "Rival outcome", (rival["outcome"].upper() if rival else "—"),
@@ -226,7 +307,7 @@ with tab_data:
             df = pd.DataFrame({"zone": [f"Z{k}" for k in risk["P_delay_by_zone"]],
                                "P(delay)": list(risk["P_delay_by_zone"].values()),
                                "cost ×": list(risk["cost_multiplier_by_zone"].values())})
-            st.bar_chart(df.set_index("zone")["P(delay)"], color="#a78bfa", height=220)
+            dark_bar(df.set_index("zone")["P(delay)"], "#a78bfa", ylabel="P(delay)")
             st.dataframe(df, hide_index=True, width="stretch")
         else:
             st.info("Run run_all.py or refresh snapshots.")
@@ -256,7 +337,7 @@ with tab_data:
             for key, lab in (("plain", "Plain"), ("risk_aware", "Risk-aware")):
                 extra = {kk: vv for kk, vv in route[key].items() if kk != "cells"}
                 st.markdown(f"**{lab}** · {len(route[key]['cells'])} cells")
-                st.json(extra, expanded=False)
+                jsonbox(extra)
         else:
             st.info("Run run_all.py or refresh snapshots.")
 
@@ -273,7 +354,7 @@ with tab_sched:
     if "schedule" in st.session_state:
         s = st.session_state.schedule
         a, b, c, d = st.columns(4)
-        kpi(a, "Method", s["method"].replace("_", " ").title())
+        kpi(a, "Method", f'<span style="font-size:1.15rem">{s["method"].replace("_", " ").replace("-", " ")}</span>')
         kpi(b, "Success", "✅ Yes" if s["success"] else "❌ No")
         kpi(c, "Assignments tried", f"{s['assignments_tried']:,}")
         kpi(d, "Runtime", f"{s['runtime_s']:.3f}s")
@@ -283,7 +364,7 @@ with tab_sched:
             l, r = st.columns([1.4, 1])
             l.dataframe(df, hide_index=True, width="stretch", height=360)
             r.markdown("**Parcels per vehicle**")
-            r.bar_chart(df.groupby("Vehicle").size(), color="#f472b6", height=320)
+            with r: dark_bar(df.groupby("Vehicle").size(), "#f472b6", 3.4, "parcels")
         else:
             st.warning(s["message"])
     else:
@@ -310,7 +391,7 @@ with tab_chat:
     for who, msg in st.session_state.chat:
         with st.chat_message(who):
             if who == "assistant":
-                try: st.json(json.loads(msg), expanded=2)
+                try: jsonbox(json.loads(msg))
                 except Exception: st.write(msg)
             else:
                 st.write(msg)
