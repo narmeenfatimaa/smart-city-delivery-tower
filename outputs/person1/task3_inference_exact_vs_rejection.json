@@ -1,0 +1,97 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "title": "Task 3: exact inference (pgmpy) vs rejection sampling",
+  "rows": [
+    {
+      "query": "Q1",
+      "P": "P(delay=delayed | weather=rain, rush_hour=rush)",
+      "exact_pgmpy": 0.5063,
+      "RS_1000_single_run": 0.5421,
+      "RS_1000_accepted": 107,
+      "RS_1000_mean_abs_err_30runs": 0.0457,
+      "RS_1000_runs_without_sample": 0,
+      "RS_100000_single_run": 0.5076,
+      "RS_100000_accepted": 10677,
+      "RS_100000_mean_abs_err_30runs": 0.0041,
+      "RS_100000_runs_without_sample": 0
+    },
+    {
+      "query": "Q2",
+      "P": "P(delay=delayed | weather=clear, rush_hour=off_peak)",
+      "exact_pgmpy": 0.1804,
+      "RS_1000_single_run": 0.2133,
+      "RS_1000_accepted": 450,
+      "RS_1000_mean_abs_err_30runs": 0.016,
+      "RS_1000_runs_without_sample": 0,
+      "RS_100000_single_run": 0.1825,
+      "RS_100000_accepted": 45268,
+      "RS_100000_mean_abs_err_30runs": 0.0018,
+      "RS_100000_runs_without_sample": 0
+    },
+    {
+      "query": "Q3a (explaining away, before)",
+      "P": "P(rush_hour=rush | congestion=high)",
+      "exact_pgmpy": 0.5931,
+      "RS_1000_single_run": 0.5723,
+      "RS_1000_accepted": 311,
+      "RS_1000_mean_abs_err_30runs": 0.0287,
+      "RS_1000_runs_without_sample": 0,
+      "RS_100000_single_run": 0.5966,
+      "RS_100000_accepted": 29126,
+      "RS_100000_mean_abs_err_30runs": 0.0021,
+      "RS_100000_runs_without_sample": 0
+    },
+    {
+      "query": "Q3b (explaining away, + event known)",
+      "P": "P(rush_hour=rush | congestion=high, public_event=event)",
+      "exact_pgmpy": 0.514,
+      "RS_1000_single_run": 0.4487,
+      "RS_1000_accepted": 78,
+      "RS_1000_mean_abs_err_30runs": 0.0464,
+      "RS_1000_runs_without_sample": 0,
+      "RS_100000_single_run": 0.5198,
+      "RS_100000_accepted": 7093,
+      "RS_100000_mean_abs_err_30runs": 0.0041,
+      "RS_100000_runs_without_sample": 0
+    },
+    {
+      "query": "Q4",
+      "P": "P(delay=delayed | roadworks=works, public_event=event)",
+      "exact_pgmpy": 0.5424,
+      "RS_1000_single_run": 0.7097,
+      "RS_1000_accepted": 31,
+      "RS_1000_mean_abs_err_30runs": 0.0673,
+      "RS_1000_runs_without_sample": 0,
+      "RS_100000_single_run": 0.5387,
+      "RS_100000_accepted": 3460,
+      "RS_100000_mean_abs_err_30runs": 0.007,
+      "RS_100000_runs_without_sample": 0
+    },
+    {
+      "query": "Q5 (diagnostic)",
+      "P": "P(weather=rain | delay=delayed)",
+      "exact_pgmpy": 0.4328,
+      "RS_1000_single_run": 0.4315,
+      "RS_1000_accepted": 292,
+      "RS_1000_mean_abs_err_30runs": 0.0312,
+      "RS_1000_runs_without_sample": 0,
+      "RS_100000_single_run": 0.4316,
+      "RS_100000_accepted": 28038,
+      "RS_100000_mean_abs_err_30runs": 0.0025,
+      "RS_100000_runs_without_sample": 0
+    },
+    {
+      "query": "Q6 (rare evidence)",
+      "P": "P(delay=delayed | weather=rain, rush_hour=rush, public_event=event, roadworks=works)",
+      "exact_pgmpy": 0.7551,
+      "RS_1000_single_run": 0.5,
+      "RS_1000_accepted": 2,
+      "RS_1000_mean_abs_err_30runs": 0.2475,
+      "RS_1000_runs_without_sample": 1,
+      "RS_100000_single_run": 0.734,
+      "RS_100000_accepted": 391,
+      "RS_100000_mean_abs_err_30runs": 0.0204,
+      "RS_100000_runs_without_sample": 0
+    }
+  ]
+}

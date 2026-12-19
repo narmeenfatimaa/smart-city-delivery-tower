@@ -1,0 +1,230 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "title": "Task 3: CPTs estimated by counting over 10000 simulated worlds (Laplace +1)",
+  "rows": [
+    {
+      "node": "weather",
+      "parents": "(none)",
+      "state_modelled": "weather=rain",
+      "P_learned": 0.3009,
+      "n_rows": 10000,
+      "P_true_hidden": 0.3
+    },
+    {
+      "node": "rush_hour",
+      "parents": "(none)",
+      "state_modelled": "rush_hour=rush",
+      "P_learned": 0.3508,
+      "n_rows": 10000,
+      "P_true_hidden": 0.35
+    },
+    {
+      "node": "public_event",
+      "parents": "(none)",
+      "state_modelled": "public_event=event",
+      "P_learned": 0.142,
+      "n_rows": 10000,
+      "P_true_hidden": 0.15
+    },
+    {
+      "node": "roadworks",
+      "parents": "(none)",
+      "state_modelled": "roadworks=works",
+      "P_learned": 0.243,
+      "n_rows": 10000,
+      "P_true_hidden": 0.25
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=clear, rush_hour=off_peak, public_event=none, roadworks=none",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.0862,
+      "n_rows": 2956,
+      "P_true_hidden": 0.0832
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=clear, rush_hour=off_peak, public_event=none, roadworks=works",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.2219,
+      "n_rows": 940,
+      "P_true_hidden": 0.1978
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=clear, rush_hour=off_peak, public_event=event, roadworks=none",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.2531,
+      "n_rows": 476,
+      "P_true_hidden": 0.2497
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=clear, rush_hour=off_peak, public_event=event, roadworks=works",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.471,
+      "n_rows": 153,
+      "P_true_hidden": 0.475
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=clear, rush_hour=rush, public_event=none, roadworks=none",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.3396,
+      "n_rows": 1600,
+      "P_true_hidden": 0.3318
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=clear, rush_hour=rush, public_event=none, roadworks=works",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.6004,
+      "n_rows": 511,
+      "P_true_hidden": 0.5744
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=clear, rush_hour=rush, public_event=event, roadworks=none",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.6264,
+      "n_rows": 271,
+      "P_true_hidden": 0.6457
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=clear, rush_hour=rush, public_event=event, roadworks=works",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.8605,
+      "n_rows": 84,
+      "P_true_hidden": 0.832
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=rain, rush_hour=off_peak, public_event=none, roadworks=none",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.1773,
+      "n_rows": 1273,
+      "P_true_hidden": 0.1824
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=rain, rush_hour=off_peak, public_event=none, roadworks=works",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.3744,
+      "n_rows": 412,
+      "P_true_hidden": 0.3775
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=rain, rush_hour=off_peak, public_event=event, roadworks=none",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.4905,
+      "n_rows": 208,
+      "P_true_hidden": 0.4502
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=rain, rush_hour=off_peak, public_event=event, roadworks=works",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.6842,
+      "n_rows": 74,
+      "P_true_hidden": 0.69
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=rain, rush_hour=rush, public_event=none, roadworks=none",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.5162,
+      "n_rows": 678,
+      "P_true_hidden": 0.5498
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=rain, rush_hour=rush, public_event=none, roadworks=works",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.7418,
+      "n_rows": 211,
+      "P_true_hidden": 0.7685
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=rain, rush_hour=rush, public_event=event, roadworks=none",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.8378,
+      "n_rows": 109,
+      "P_true_hidden": 0.8176
+    },
+    {
+      "node": "congestion",
+      "parents": "weather=rain, rush_hour=rush, public_event=event, roadworks=works",
+      "state_modelled": "congestion=high",
+      "P_learned": 0.913,
+      "n_rows": 44,
+      "P_true_hidden": 0.9241
+    },
+    {
+      "node": "delay",
+      "parents": "congestion=low, weather=clear, roadworks=none",
+      "state_modelled": "delay=delayed",
+      "P_learned": 0.0936,
+      "n_rows": 4216,
+      "P_true_hidden": 0.0911
+    },
+    {
+      "node": "delay",
+      "parents": "congestion=low, weather=clear, roadworks=works",
+      "state_modelled": "delay=delayed",
+      "P_learned": 0.1854,
+      "n_rows": 1028,
+      "P_true_hidden": 0.1824
+    },
+    {
+      "node": "delay",
+      "parents": "congestion=low, weather=rain, roadworks=none",
+      "state_modelled": "delay=delayed",
+      "P_learned": 0.1746,
+      "n_rows": 1499,
+      "P_true_hidden": 0.168
+    },
+    {
+      "node": "delay",
+      "parents": "congestion=low, weather=rain, roadworks=works",
+      "state_modelled": "delay=delayed",
+      "P_learned": 0.3353,
+      "n_rows": 338,
+      "P_true_hidden": 0.31
+    },
+    {
+      "node": "delay",
+      "parents": "congestion=high, weather=clear, roadworks=none",
+      "state_modelled": "delay=delayed",
+      "P_learned": 0.5032,
+      "n_rows": 1087,
+      "P_true_hidden": 0.475
+    },
+    {
+      "node": "delay",
+      "parents": "congestion=high, weather=clear, roadworks=works",
+      "state_modelled": "delay=delayed",
+      "P_learned": 0.6707,
+      "n_rows": 660,
+      "P_true_hidden": 0.6682
+    },
+    {
+      "node": "delay",
+      "parents": "congestion=high, weather=rain, roadworks=none",
+      "state_modelled": "delay=delayed",
+      "P_learned": 0.6615,
+      "n_rows": 769,
+      "P_true_hidden": 0.6457
+    },
+    {
+      "node": "delay",
+      "parents": "congestion=high, weather=rain, roadworks=works",
+      "state_modelled": "delay=delayed",
+      "P_learned": 0.7951,
+      "n_rows": 403,
+      "P_true_hidden": 0.8022
+    }
+  ]
+}

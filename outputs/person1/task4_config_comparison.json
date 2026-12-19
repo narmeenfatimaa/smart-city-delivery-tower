@@ -1,0 +1,45 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "title": "Task 4: mean and 95% CI (t-distribution over days)",
+  "rows": [
+    {
+      "config": "C0",
+      "days": 12,
+      "on_time_rate_mean": 0.73,
+      "on_time_rate_ci95": 0.044,
+      "total_route_cost_mean": 3387.167,
+      "total_route_cost_ci95": 216.499,
+      "rival_interceptions_mean": 2.5,
+      "rival_interceptions_ci95": 0.919,
+      "mean_trip_delay_prob_mean": 0.257,
+      "mean_trip_delay_prob_ci95": 0.054,
+      "mean_replans_per_day": 20.0
+    },
+    {
+      "config": "C1",
+      "days": 12,
+      "on_time_rate_mean": 0.823,
+      "on_time_rate_ci95": 0.056,
+      "total_route_cost_mean": 5002.646,
+      "total_route_cost_ci95": 246.087,
+      "rival_interceptions_mean": 4.5,
+      "rival_interceptions_ci95": 1.544,
+      "mean_trip_delay_prob_mean": 0.25,
+      "mean_trip_delay_prob_ci95": 0.057,
+      "mean_replans_per_day": 33.9
+    },
+    {
+      "config": "C2",
+      "days": 12,
+      "on_time_rate_mean": 0.823,
+      "on_time_rate_ci95": 0.056,
+      "total_route_cost_mean": 5015.604,
+      "total_route_cost_ci95": 242.766,
+      "rival_interceptions_mean": 4.583,
+      "rival_interceptions_ci95": 1.544,
+      "mean_trip_delay_prob_mean": 0.247,
+      "mean_trip_delay_prob_ci95": 0.056,
+      "mean_replans_per_day": 35.4
+    }
+  ]
+}

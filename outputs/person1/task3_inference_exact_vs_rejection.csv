@@ -1,0 +1,9 @@
+# Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)
+query,P,exact_pgmpy,RS_1000_single_run,RS_1000_accepted,RS_1000_mean_abs_err_30runs,RS_1000_runs_without_sample,RS_100000_single_run,RS_100000_accepted,RS_100000_mean_abs_err_30runs,RS_100000_runs_without_sample
+Q1,"P(delay=delayed | weather=rain, rush_hour=rush)",0.5063,0.5421,107,0.0457,0,0.5076,10677,0.0041,0
+Q2,"P(delay=delayed | weather=clear, rush_hour=off_peak)",0.1804,0.2133,450,0.016,0,0.1825,45268,0.0018,0
+"Q3a (explaining away, before)",P(rush_hour=rush | congestion=high),0.5931,0.5723,311,0.0287,0,0.5966,29126,0.0021,0
+"Q3b (explaining away, + event known)","P(rush_hour=rush | congestion=high, public_event=event)",0.514,0.4487,78,0.0464,0,0.5198,7093,0.0041,0
+Q4,"P(delay=delayed | roadworks=works, public_event=event)",0.5424,0.7097,31,0.0673,0,0.5387,3460,0.007,0
+Q5 (diagnostic),P(weather=rain | delay=delayed),0.4328,0.4315,292,0.0312,0,0.4316,28038,0.0025,0
+Q6 (rare evidence),"P(delay=delayed | weather=rain, rush_hour=rush, public_event=event, roadworks=works)",0.7551,0.5,2,0.2475,1,0.734,391,0.0204,0

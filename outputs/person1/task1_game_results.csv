@@ -1,0 +1,6 @@
+# Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)
+agent,games,wins,draws,losses,win_rate,win_ci95_lo,win_ci95_hi,draw_rate,draw_ci95_lo,draw_ci95_hi,loss_rate,loss_ci95_lo,loss_ci95_hi,mean_vehicle_moves,mean_slips_per_game,slips_ci95,games_needing_replan_pct,replans_per_100_moves,mean_vehicle_nodes_per_game
+Greedy route-follower (no lookahead),60,16,9,35,0.267,0.171,0.39,0.15,0.081,0.261,0.583,0.457,0.699,4.82,1.42,0.34,66.7,29.4,0.0
+Minimax d=3 (default w),60,18,15,27,0.3,0.199,0.425,0.25,0.158,0.372,0.45,0.331,0.575,6.68,1.72,0.33,80.0,25.7,303.8
+Alpha-Beta d=3 (default w),60,18,15,27,0.3,0.199,0.425,0.25,0.158,0.372,0.45,0.331,0.575,6.68,1.72,0.33,80.0,25.7,203.6
+Alpha-Beta d=3 (tuned w),60,19,18,23,0.317,0.213,0.442,0.3,0.199,0.425,0.383,0.271,0.51,7.37,1.88,0.36,80.0,25.6,227.1

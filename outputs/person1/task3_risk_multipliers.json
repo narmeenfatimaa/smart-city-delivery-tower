@@ -1,0 +1,134 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "title": "Task 3: P(delay) and cost multiplier 1+1.15*P for all 16 evidence sets",
+  "rows": [
+    {
+      "weather": "clear",
+      "rush_hour": "off_peak",
+      "event_in_zone": 0,
+      "roadworks_in_zone": 0,
+      "P(delay)": 0.129,
+      "cost_multiplier": 1.148
+    },
+    {
+      "weather": "clear",
+      "rush_hour": "off_peak",
+      "event_in_zone": 0,
+      "roadworks_in_zone": 1,
+      "P(delay)": 0.2931,
+      "cost_multiplier": 1.337
+    },
+    {
+      "weather": "clear",
+      "rush_hour": "off_peak",
+      "event_in_zone": 1,
+      "roadworks_in_zone": 0,
+      "P(delay)": 0.1973,
+      "cost_multiplier": 1.227
+    },
+    {
+      "weather": "clear",
+      "rush_hour": "off_peak",
+      "event_in_zone": 1,
+      "roadworks_in_zone": 1,
+      "P(delay)": 0.414,
+      "cost_multiplier": 1.476
+    },
+    {
+      "weather": "clear",
+      "rush_hour": "rush",
+      "event_in_zone": 0,
+      "roadworks_in_zone": 0,
+      "P(delay)": 0.2327,
+      "cost_multiplier": 1.268
+    },
+    {
+      "weather": "clear",
+      "rush_hour": "rush",
+      "event_in_zone": 0,
+      "roadworks_in_zone": 1,
+      "P(delay)": 0.4768,
+      "cost_multiplier": 1.548
+    },
+    {
+      "weather": "clear",
+      "rush_hour": "rush",
+      "event_in_zone": 1,
+      "roadworks_in_zone": 0,
+      "P(delay)": 0.3502,
+      "cost_multiplier": 1.403
+    },
+    {
+      "weather": "clear",
+      "rush_hour": "rush",
+      "event_in_zone": 1,
+      "roadworks_in_zone": 1,
+      "P(delay)": 0.603,
+      "cost_multiplier": 1.693
+    },
+    {
+      "weather": "rain",
+      "rush_hour": "off_peak",
+      "event_in_zone": 0,
+      "roadworks_in_zone": 0,
+      "P(delay)": 0.2609,
+      "cost_multiplier": 1.3
+    },
+    {
+      "weather": "rain",
+      "rush_hour": "off_peak",
+      "event_in_zone": 0,
+      "roadworks_in_zone": 1,
+      "P(delay)": 0.5074,
+      "cost_multiplier": 1.584
+    },
+    {
+      "weather": "rain",
+      "rush_hour": "off_peak",
+      "event_in_zone": 1,
+      "roadworks_in_zone": 0,
+      "P(delay)": 0.4134,
+      "cost_multiplier": 1.475
+    },
+    {
+      "weather": "rain",
+      "rush_hour": "off_peak",
+      "event_in_zone": 1,
+      "roadworks_in_zone": 1,
+      "P(delay)": 0.6499,
+      "cost_multiplier": 1.747
+    },
+    {
+      "weather": "rain",
+      "rush_hour": "rush",
+      "event_in_zone": 0,
+      "roadworks_in_zone": 0,
+      "P(delay)": 0.4259,
+      "cost_multiplier": 1.49
+    },
+    {
+      "weather": "rain",
+      "rush_hour": "rush",
+      "event_in_zone": 0,
+      "roadworks_in_zone": 1,
+      "P(delay)": 0.6763,
+      "cost_multiplier": 1.778
+    },
+    {
+      "weather": "rain",
+      "rush_hour": "rush",
+      "event_in_zone": 1,
+      "roadworks_in_zone": 0,
+      "P(delay)": 0.5825,
+      "cost_multiplier": 1.67
+    },
+    {
+      "weather": "rain",
+      "rush_hour": "rush",
+      "event_in_zone": 1,
+      "roadworks_in_zone": 1,
+      "P(delay)": 0.7551,
+      "cost_multiplier": 1.868
+    }
+  ]
+}

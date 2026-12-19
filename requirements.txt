@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+matplotlib
+pgmpy
+streamlit
+openai   # optional: only needed for live LLM routing in the dispatcher (set OPENAI_API_KEY)

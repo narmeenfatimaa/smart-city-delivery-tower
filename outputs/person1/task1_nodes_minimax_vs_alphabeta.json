@@ -1,0 +1,66 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "title": "Task 1: nodes searched per depth",
+  "rows": [
+    {
+      "depth": 1,
+      "minimax_nodes_mean": 4.2,
+      "minimax_ci95": 0.2,
+      "alphabeta_nodes_mean": 4.2,
+      "alphabeta_ci95": 0.2,
+      "reduction_pct": 0.0,
+      "positions": 60,
+      "same_decision": true
+    },
+    {
+      "depth": 2,
+      "minimax_nodes_mean": 12.3,
+      "minimax_ci95": 1.0,
+      "alphabeta_nodes_mean": 10.0,
+      "alphabeta_ci95": 0.6,
+      "reduction_pct": 18.7,
+      "positions": 60,
+      "same_decision": true
+    },
+    {
+      "depth": 3,
+      "minimax_nodes_mean": 38.8,
+      "minimax_ci95": 3.8,
+      "alphabeta_nodes_mean": 27.1,
+      "alphabeta_ci95": 2.3,
+      "reduction_pct": 30.1,
+      "positions": 60,
+      "same_decision": true
+    },
+    {
+      "depth": 4,
+      "minimax_nodes_mean": 115.3,
+      "minimax_ci95": 13.1,
+      "alphabeta_nodes_mean": 60.5,
+      "alphabeta_ci95": 6.2,
+      "reduction_pct": 47.5,
+      "positions": 60,
+      "same_decision": true
+    },
+    {
+      "depth": 5,
+      "minimax_nodes_mean": 372.7,
+      "minimax_ci95": 49.2,
+      "alphabeta_nodes_mean": 149.8,
+      "alphabeta_ci95": 19.1,
+      "reduction_pct": 59.8,
+      "positions": 60,
+      "same_decision": true
+    },
+    {
+      "depth": 6,
+      "minimax_nodes_mean": 1136.8,
+      "minimax_ci95": 176.2,
+      "alphabeta_nodes_mean": 330.8,
+      "alphabeta_ci95": 49.2,
+      "reduction_pct": 70.9,
+      "positions": 60,
+      "same_decision": true
+    }
+  ]
+}

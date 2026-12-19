@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+grid_*.npy
+.DS_Store
+outputs/dispatcher_logs/failures.jsonl

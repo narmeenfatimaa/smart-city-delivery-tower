@@ -1,0 +1,5 @@
+# Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)
+simulations,max_abs_CPT_error_vs_true,mean_abs_CPT_error_vs_true
+2000,0.17,0.0373
+10000,0.0381,0.0125
+50000,0.0312,0.0081

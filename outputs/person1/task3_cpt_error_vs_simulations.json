@@ -1,0 +1,21 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "title": "Task 3: CPT estimation error vs number of simulated runs",
+  "rows": [
+    {
+      "simulations": 2000,
+      "max_abs_CPT_error_vs_true": 0.17,
+      "mean_abs_CPT_error_vs_true": 0.0373
+    },
+    {
+      "simulations": 10000,
+      "max_abs_CPT_error_vs_true": 0.0381,
+      "mean_abs_CPT_error_vs_true": 0.0125
+    },
+    {
+      "simulations": 50000,
+      "max_abs_CPT_error_vs_true": 0.0312,
+      "mean_abs_CPT_error_vs_true": 0.0081
+    }
+  ]
+}

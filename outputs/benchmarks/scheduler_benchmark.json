@@ -1,0 +1,52 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "instance_id": "8d0f4635",
+  "grid_size": 33,
+  "capacity": 7,
+  "results": [
+    {
+      "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+      "instance": "daily",
+      "parcels": 41,
+      "method": "Backtracking-MRV-FC",
+      "success": true,
+      "assignments_tried": 41,
+      "runtime_s": 0.107143,
+      "conflicts": 0,
+      "message": "Solved."
+    },
+    {
+      "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+      "instance": "daily",
+      "parcels": 41,
+      "method": "Min-Conflicts",
+      "success": true,
+      "assignments_tried": 101,
+      "runtime_s": 0.002582,
+      "conflicts": 0,
+      "message": "Solved in 7 steps."
+    },
+    {
+      "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+      "instance": "stress-test",
+      "parcels": 127,
+      "method": "Backtracking-MRV-FC",
+      "success": true,
+      "assignments_tried": 127,
+      "runtime_s": 2.220851,
+      "conflicts": 0,
+      "message": "Solved."
+    },
+    {
+      "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+      "instance": "stress-test",
+      "parcels": 127,
+      "method": "Min-Conflicts",
+      "success": true,
+      "assignments_tried": 3587,
+      "runtime_s": 0.333039,
+      "conflicts": 0,
+      "message": "Solved in 314 steps."
+    }
+  ]
+}

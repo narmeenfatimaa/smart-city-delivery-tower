@@ -1,0 +1,8 @@
+# Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)
+depth,minimax_nodes_mean,minimax_ci95,alphabeta_nodes_mean,alphabeta_ci95,reduction_pct,positions,same_decision
+1,4.2,0.2,4.2,0.2,0.0,60,True
+2,12.3,1.0,10.0,0.6,18.7,60,True
+3,38.8,3.8,27.1,2.3,30.1,60,True
+4,115.3,13.1,60.5,6.2,47.5,60,True
+5,372.7,49.2,149.8,19.1,59.8,60,True
+6,1136.8,176.2,330.8,49.2,70.9,60,True

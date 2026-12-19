@@ -1,0 +1,9 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "explaining_away": {
+    "prior_P(rush)": 0.35082983403319334,
+    "P(rush|congestion=high)": 0.5931272972984251,
+    "P(rush|congestion=high, public_event=event)": 0.5139936600710314,
+    "explained_away": true
+  }
+}

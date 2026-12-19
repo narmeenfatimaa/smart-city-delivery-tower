@@ -1,0 +1,39 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "title": "Task 4: paired differences between configurations (same days, same randomness)",
+  "rows": [
+    {
+      "paired_difference": "C1 - C0",
+      "on_time_rate_mean": 0.093,
+      "on_time_rate_ci95": 0.072,
+      "total_route_cost_mean": 1615.479,
+      "total_route_cost_ci95": 293.521,
+      "rival_interceptions_mean": 2.0,
+      "rival_interceptions_ci95": 1.149,
+      "mean_trip_delay_prob_mean": -0.007,
+      "mean_trip_delay_prob_ci95": 0.017
+    },
+    {
+      "paired_difference": "C2 - C1",
+      "on_time_rate_mean": 0.0,
+      "on_time_rate_ci95": 0.0,
+      "total_route_cost_mean": 12.958,
+      "total_route_cost_ci95": 25.962,
+      "rival_interceptions_mean": 0.083,
+      "rival_interceptions_ci95": 0.183,
+      "mean_trip_delay_prob_mean": -0.003,
+      "mean_trip_delay_prob_ci95": 0.004
+    },
+    {
+      "paired_difference": "C2 - C0",
+      "on_time_rate_mean": 0.093,
+      "on_time_rate_ci95": 0.072,
+      "total_route_cost_mean": 1628.438,
+      "total_route_cost_ci95": 292.959,
+      "rival_interceptions_mean": 2.083,
+      "rival_interceptions_ci95": 1.195,
+      "mean_trip_delay_prob_mean": -0.01,
+      "mean_trip_delay_prob_ci95": 0.018
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
+  "tests": [
+    {
+      "request": "Deliver stop 3 first.",
+      "expected_tool": "plan_route",
+      "ok": true,
+      "tool": "plan_route",
+      "error": null,
+      "result": {
+        "risk_aware": false,
+        "cells": [
+          [
+            32,
+            19
+          ],
+          [
+            31,
+            19
+          ],
+          [
+            31,
+            20
+          ],
+          [
+            30,
+            20
+          ],
+          [
+            29,
+            20
+          ],
+          [
+            29,
+            19
+          ],
+          [
+            28,
+            19
+          ],
+          [
+            27,
+            19
+          ],
+          [
+            26,
+            19
+          ],
+          [
+            26,
+            18
+          ],
+          [
+            26,
+            17
+          ],
+          [
+            26,
+            16
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            26,
+            11
+          ],
+          [
+            26,
+            10
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            26,
+            8
+          ],
+          [
+            26,
+            7
+          ],
+          [
+            26,
+            6
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            25,
+            5
+          ]
+        ],
+        "length": 24,
+        "planner_cost": 86.25,
+        "plain_cost": 86.25,
+        "delivery_order": [
+          [
+            25,
+            5
+          ]
+        ],
+        "nodes_expanded": 24
+      }
+    },
+    {
+      "request": "Is the east corridor risky now?",
+      "expected_tool": "query_risk",
+      "ok": true,
+      "tool": "query_risk",
+      "error": null,
+      "result": {
+        "location": "east corridor",
+        "mean_P_delay": 0.2609,
+        "zones": {
+          "2": 0.2609,
+          "5": 0.2609,
+          "8": 0.2609
+        },
+        "cost_multiplier": 1.3,
+        "context": {
+          "weather": "rain",
+          "rush_hour": "off_peak",
+          "event_zones": [],
+          "roadworks_zones": [
+            0,
+            4,
+            6
+          ]
+        },
+        "source": "pgmpy exact inference on the CPTs learned by counting"
+      }
+    },
+    {
+      "request": "Reschedule after vehicle 2 breaks down.",
+      "expected_tool": "reschedule",
+      "ok": true,
+      "tool": "reschedule",
+      "error": null,
+      "result": {
+        "solver": "CSP backtracking+MRV+forward-checking",
+        "pending_parcels": 41,
+        "assigned": 41,
+        "unassigned": 0,
+        "trips": {
+          "vehicle 0 @ slot 3": 4,
+          "vehicle 0 @ slot 4": 3,
+          "vehicle 0 @ slot 5": 3,
+          "vehicle 0 @ slot 6": 3,
+          "vehicle 0 @ slot 7": 3,
+          "vehicle 0 @ slot 8": 2,
+          "vehicle 0 @ slot 9": 2,
+          "vehicle 0 @ slot 10": 2,
+          "vehicle 0 @ slot 11": 1,
+          "vehicle 2 @ slot 3": 3,
+          "vehicle 2 @ slot 4": 3,
+          "vehicle 2 @ slot 5": 2,
+          "vehicle 2 @ slot 6": 2,
+          "vehicle 2 @ slot 7": 2,
+          "vehicle 2 @ slot 8": 2,
+          "vehicle 2 @ slot 9": 2,
+          "vehicle 2 @ slot 10": 2
+        }
+      }
+    },
+    {
+      "request": "Run a one-day simulation using C1.",
+      "expected_tool": "simulate",
+      "ok": true,
+      "tool": "simulate",
+      "error": null,
+      "result": {
+        "configuration": "C1",
+        "days": 1,
+        "on_time_rate": {
+          "mean": 0.707,
+          "ci95": 0.0
+        },
+        "total_route_cost": {
+          "mean": 4810.75,
+          "ci95": 0.0
+        },
+        "rival_interceptions": {
+          "mean": 5,
+          "ci95": 0.0
+        }
+      }
+    },
+    {
+      "request": "Plan a route from the depot to stop 5.",
+      "expected_tool": "plan_route",
+      "ok": true,
+      "tool": "plan_route",
+      "error": null,
+      "result": {
+        "risk_aware": false,
+        "cells": [
+          [
+            32,
+            19
+          ],
+          [
+            31,
+            19
+          ],
+          [
+            31,
+            20
+          ],
+          [
+            30,
+            20
+          ],
+          [
+            30,
+            21
+          ],
+          [
+            29,
+            21
+          ],
+          [
+            29,
+            22
+          ],
+          [
+            29,
+            23
+          ],
+          [
+            28,
+            23
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            29,
+            25
+          ]
+        ],
+        "length": 12,
+        "planner_cost": 48.75,
+        "plain_cost": 48.75,
+        "delivery_order": [
+          [
+            29,
+            25
+          ]
+        ],
+        "nodes_expanded": 12
+      }
+    },
+    {
+      "request": "Is the north corridor likely to experience delays?",
+      "expected_tool": "query_risk",
+      "ok": true,
+      "tool": "query_risk",
+      "error": null,
+      "result": {
+        "location": "all",
+        "mean_P_delay": 0.3431,
+        "zones": {
+          "0": 0.5074,
+          "1": 0.2609,
+          "2": 0.2609,
+          "3": 0.2609,
+          "4": 0.5074,
+          "5": 0.2609,
+          "6": 0.5074,
+          "7": 0.2609,
+          "8": 0.2609
+        },
+        "cost_multiplier": 1.395,
+        "context": {
+          "weather": "rain",
+          "rush_hour": "off_peak",
+          "event_zones": [],
+          "roadworks_zones": [
+            0,
+            4,
+            6
+          ]
+        },
+        "source": "pgmpy exact inference on the CPTs learned by counting"
+      }
+    },
+    {
+      "request": "The depot has an outage; reschedule from slot 4.",
+      "expected_tool": "reschedule",
+      "ok": true,
+      "tool": "reschedule",
+      "error": null,
+      "result": {
+        "solver": "CSP backtracking+MRV+forward-checking (+3 expired windows relaxed)",
+        "pending_parcels": 34,
+        "assigned": 34,
+        "unassigned": 0,
+        "trips": {
+          "vehicle 0 @ slot 5": 3,
+          "vehicle 0 @ slot 6": 2,
+          "vehicle 0 @ slot 7": 3,
+          "vehicle 0 @ slot 8": 3,
+          "vehicle 0 @ slot 9": 3,
+          "vehicle 0 @ slot 10": 2,
+          "vehicle 0 @ slot 11": 2,
+          "vehicle 1 @ slot 5": 2,
+          "vehicle 1 @ slot 7": 3,
+          "vehicle 1 @ slot 9": 2,
+          "vehicle 1 @ slot 10": 2,
+          "vehicle 1 @ slot 11": 2,
+          "vehicle 2 @ slot 6": 2,
+          "vehicle 2 @ slot 8": 3
+        }
+      }
+    },
+    {
+      "request": "Compare the three configurations over 10 days.",
+      "expected_tool": "simulate",
+      "ok": true,
+      "tool": "simulate",
+      "error": null,
+      "result": {
+        "configuration": "C1",
+        "days": 10,
+        "on_time_rate": {
+          "mean": 0.841,
+          "ci95": 0.06
+        },
+        "total_route_cost": {
+          "mean": 4935.725,
+          "ci95": 276.812
+        },
+        "rival_interceptions": {
+          "mean": 3.7,
+          "ci95": 1.121
+        }
+      }
+    },
+    {
+      "request": "A rival swarm disrupts operations; reschedule at slot 6.",
+      "expected_tool": "reschedule",
+      "ok": true,
+      "tool": "reschedule",
+      "error": null,
+      "result": {
+        "solver": "CSP backtracking+MRV+forward-checking",
+        "pending_parcels": 27,
+        "assigned": 27,
+        "unassigned": 0,
+        "trips": {
+          "vehicle 0 @ slot 6": 2,
+          "vehicle 0 @ slot 7": 3,
+          "vehicle 0 @ slot 8": 3,
+          "vehicle 0 @ slot 9": 3,
+          "vehicle 0 @ slot 10": 2,
+          "vehicle 0 @ slot 11": 1,
+          "vehicle 1 @ slot 7": 3,
+          "vehicle 1 @ slot 8": 3,
+          "vehicle 1 @ slot 9": 2,
+          "vehicle 1 @ slot 10": 2,
+          "vehicle 1 @ slot 11": 1,
+          "vehicle 2 @ slot 6": 2
+        }
+      }
+    },
+    {
+      "request": "What is the risk in the south corridor?",
+      "expected_tool": "query_risk",
+      "ok": true,
+      "tool": "query_risk",
+      "error": null,
+      "result": {
+        "location": "south corridor",
+        "mean_P_delay": 0.3431,
+        "zones": {
+          "6": 0.5074,
+          "7": 0.2609,
+          "8": 0.2609
+        },
+        "cost_multiplier": 1.395,
+        "context": {
+          "weather": "rain",
+          "rush_hour": "off_peak",
+          "event_zones": [],
+          "roadworks_zones": [
+            0,
+            4,
+            6
+          ]
+        },
+        "source": "pgmpy exact inference on the CPTs learned by counting"
+      }
+    }
+  ],
+  "passed": 10,
+  "total": 10
+}

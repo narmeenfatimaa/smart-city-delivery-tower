@@ -1,0 +1,30 @@
+# Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)
+node,parents,state_modelled,P_learned,n_rows,P_true_hidden
+weather,(none),weather=rain,0.3009,10000,0.3
+rush_hour,(none),rush_hour=rush,0.3508,10000,0.35
+public_event,(none),public_event=event,0.142,10000,0.15
+roadworks,(none),roadworks=works,0.243,10000,0.25
+congestion,"weather=clear, rush_hour=off_peak, public_event=none, roadworks=none",congestion=high,0.0862,2956,0.0832
+congestion,"weather=clear, rush_hour=off_peak, public_event=none, roadworks=works",congestion=high,0.2219,940,0.1978
+congestion,"weather=clear, rush_hour=off_peak, public_event=event, roadworks=none",congestion=high,0.2531,476,0.2497
+congestion,"weather=clear, rush_hour=off_peak, public_event=event, roadworks=works",congestion=high,0.471,153,0.475
+congestion,"weather=clear, rush_hour=rush, public_event=none, roadworks=none",congestion=high,0.3396,1600,0.3318
+congestion,"weather=clear, rush_hour=rush, public_event=none, roadworks=works",congestion=high,0.6004,511,0.5744
+congestion,"weather=clear, rush_hour=rush, public_event=event, roadworks=none",congestion=high,0.6264,271,0.6457
+congestion,"weather=clear, rush_hour=rush, public_event=event, roadworks=works",congestion=high,0.8605,84,0.832
+congestion,"weather=rain, rush_hour=off_peak, public_event=none, roadworks=none",congestion=high,0.1773,1273,0.1824
+congestion,"weather=rain, rush_hour=off_peak, public_event=none, roadworks=works",congestion=high,0.3744,412,0.3775
+congestion,"weather=rain, rush_hour=off_peak, public_event=event, roadworks=none",congestion=high,0.4905,208,0.4502
+congestion,"weather=rain, rush_hour=off_peak, public_event=event, roadworks=works",congestion=high,0.6842,74,0.69
+congestion,"weather=rain, rush_hour=rush, public_event=none, roadworks=none",congestion=high,0.5162,678,0.5498
+congestion,"weather=rain, rush_hour=rush, public_event=none, roadworks=works",congestion=high,0.7418,211,0.7685
+congestion,"weather=rain, rush_hour=rush, public_event=event, roadworks=none",congestion=high,0.8378,109,0.8176
+congestion,"weather=rain, rush_hour=rush, public_event=event, roadworks=works",congestion=high,0.913,44,0.9241
+delay,"congestion=low, weather=clear, roadworks=none",delay=delayed,0.0936,4216,0.0911
+delay,"congestion=low, weather=clear, roadworks=works",delay=delayed,0.1854,1028,0.1824
+delay,"congestion=low, weather=rain, roadworks=none",delay=delayed,0.1746,1499,0.168
+delay,"congestion=low, weather=rain, roadworks=works",delay=delayed,0.3353,338,0.31
+delay,"congestion=high, weather=clear, roadworks=none",delay=delayed,0.5032,1087,0.475
+delay,"congestion=high, weather=clear, roadworks=works",delay=delayed,0.6707,660,0.6682
+delay,"congestion=high, weather=rain, roadworks=none",delay=delayed,0.6615,769,0.6457
+delay,"congestion=high, weather=rain, roadworks=works",delay=delayed,0.7951,403,0.8022

@@ -1,0 +1,5 @@
+# Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)
+paired_difference,on_time_rate_mean,on_time_rate_ci95,total_route_cost_mean,total_route_cost_ci95,rival_interceptions_mean,rival_interceptions_ci95,mean_trip_delay_prob_mean,mean_trip_delay_prob_ci95
+C1 - C0,0.093,0.072,1615.479,293.521,2.0,1.149,-0.007,0.017
+C2 - C1,0.0,0.0,12.958,25.962,0.083,0.183,-0.003,0.004
+C2 - C0,0.093,0.072,1628.438,292.959,2.083,1.195,-0.01,0.018
