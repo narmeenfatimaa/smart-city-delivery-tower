@@ -28,6 +28,7 @@ import pandas as pd
 from scipy import stats
 
 import oel_bridge as ob
+from config import N_ZONES, ZONES_PER_SIDE
 
 try:                                            # pgmpy >= 1.0 / older
     from pgmpy.models import DiscreteBayesianNetwork as _BN
@@ -195,7 +196,7 @@ class Context:
 
 
 class RiskModel:
-    def __init__(self, bridge: ob.OELBridge, cpts: Dict[str, np.ndarray], lam: Optional[float] = None, zones: int = 3):
+    def __init__(self, bridge: ob.OELBridge, cpts: Dict[str, np.ndarray], lam: Optional[float] = None, zones: int = ZONES_PER_SIDE):
         self.br = bridge
         self.lam = float(bridge.ext["risk_lambda"] if lam is None else lam)
         self.zones = zones
@@ -252,7 +253,7 @@ def find_route_change_example(br: ob.OELBridge, model: RiskModel) -> Optional[di
                         "base_cells_in_risky_zone": int(zc[z]),
                         "risk_cells_in_risky_zone": int(sum(model.zone_of(c) == z for c in risk.cells)),
                         "P_delay_risky_zone": round(model.p_zone(ctx, int(z)), 3),
-                        "P_delay_calm_zone": round(model.p_zone(ctx, (int(z) + 1) % 9 if (int(z) + 1) % 9 != z else 0), 3)}
+                        "P_delay_calm_zone": round(model.p_zone(ctx, (int(z) + 1) % model.zones ** 2 if (int(z) + 1) % model.zones ** 2 != z else 0), 3)}
                 if best is None or cand["base_cells_in_risky_zone"] - cand["risk_cells_in_risky_zone"] > \
                         best["base_cells_in_risky_zone"] - best["risk_cells_in_risky_zone"]:
                     best = cand

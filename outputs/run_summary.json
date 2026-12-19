@@ -25,7 +25,7 @@
         "method": "Backtracking-MRV-FC",
         "success": true,
         "assignments_tried": 41,
-        "runtime_s": 0.107143,
+        "runtime_s": 0.116325,
         "conflicts": 0,
         "message": "Solved."
       },
@@ -35,10 +35,10 @@
         "parcels": 41,
         "method": "Min-Conflicts",
         "success": true,
-        "assignments_tried": 101,
-        "runtime_s": 0.002582,
+        "assignments_tried": 149,
+        "runtime_s": 0.004596,
         "conflicts": 0,
-        "message": "Solved in 7 steps."
+        "message": "Solved in 11 steps."
       },
       {
         "stamp": "Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731)",
@@ -47,7 +47,7 @@
         "method": "Backtracking-MRV-FC",
         "success": true,
         "assignments_tried": 127,
-        "runtime_s": 2.220851,
+        "runtime_s": 2.339643,
         "conflicts": 0,
         "message": "Solved."
       },
@@ -57,10 +57,10 @@
         "parcels": 127,
         "method": "Min-Conflicts",
         "success": true,
-        "assignments_tried": 3587,
-        "runtime_s": 0.333039,
+        "assignments_tried": 2475,
+        "runtime_s": 0.250221,
         "conflicts": 0,
-        "message": "Solved in 314 steps."
+        "message": "Solved in 211 steps."
       }
     ]
   },

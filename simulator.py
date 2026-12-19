@@ -31,6 +31,7 @@ import pandas as pd
 from scipy import stats
 
 import oel_bridge as ob
+from config import N_ZONES
 import rival as rv
 import risk as rk
 import schedule_interface as si
@@ -64,9 +65,9 @@ def make_day(day: int, br: ob.OELBridge) -> Tuple[List[si.Parcel], DayWorld]:
         special = str(rng.choice(ext["special_parcel_classes"])) if rng.random() < 0.2 else None
         parcels.append(si.Parcel(pid, br.stops[int(rng.integers(len(br.stops)))], s, s + wdt - 1, special))
     rw = np.random.default_rng([BASE_SEED, day, 3])
-    works = frozenset(z for z in range(9) if rw.random() < 0.2)
+    works = frozenset(z for z in range(N_ZONES) if rw.random() < 0.2)
     events = {}
-    for z in range(9):
+    for z in range(N_ZONES):
         if rw.random() < 0.3:
             a = int(rw.integers(0, H - 3))
             events[z] = (a, a + 3)
@@ -188,10 +189,10 @@ def execute_trip(br: ob.OELBridge, model: rk.RiskModel, cfg: str, ctx: rk.Contex
     res.cells = len(visited)
     # ---- ground-truth delay (hidden simulator of risk.py), common random numbers across configs
     zm = model.zone_map
-    share = np.bincount([int(zm[c]) for c in visited], minlength=9) / len(visited)
-    u_c = rw.random(9); u_d = rw.random()
+    share = np.bincount([int(zm[c]) for c in visited], minlength=model.zones ** 2) / len(visited)
+    u_c = rw.random(model.zones ** 2); u_d = rw.random()
     p_trip = 0.0
-    for z in range(9):
+    for z in range(model.zones ** 2):
         e, wk = int(z in ctx.event_zones), int(z in ctx.works_zones)
         cong = int(u_c[z] < rk.true_p_congestion(ctx.weather, ctx.rush, e, wk))
         p_trip += share[z] * rk.true_p_delay(cong, ctx.weather, wk)

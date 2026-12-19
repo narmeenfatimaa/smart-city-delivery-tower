@@ -1,5 +1,5 @@
 stamp,instance,parcels,method,success,assignments_tried,runtime_s,conflicts,message
-Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731),daily,41,Backtracking-MRV-FC,True,41,0.107143,0,Solved.
-Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731),daily,41,Min-Conflicts,True,101,0.002582,0,Solved in 7 steps.
-Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731),stress-test,127,Backtracking-MRV-FC,True,127,2.220851,0,Solved.
-Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731),stress-test,127,Min-Conflicts,True,3587,0.333039,0,Solved in 314 steps.
+Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731),daily,41,Backtracking-MRV-FC,True,41,0.116325,0,Solved.
+Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731),daily,41,Min-Conflicts,True,149,0.004596,0,Solved in 11 steps.
+Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731),stress-test,127,Backtracking-MRV-FC,True,127,2.339643,0,Solved.
+Narmeen Fatima (504271) | Usaid Rauf (534737) | Faique Mustafa (534731),stress-test,127,Min-Conflicts,True,2475,0.250221,0,Solved in 211 steps.
